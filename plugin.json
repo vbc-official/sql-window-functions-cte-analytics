@@ -1,0 +1,17 @@
+{
+  "name": "sql-window-functions-cte-analytics",
+  "displayName": "Analytical SQL Using Window Functions, CTEs, and Rollups (SQL Phân tích với Window Functions, CTEs và Rollups)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-window-functions-cte-analytics",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Analytical SQL Using Window Functions, CTEs, and Rollups | SQL Phân tích với Window Functions, CTEs và Rollups - Viết truy vấn SQL phân tích một lượt dễ đọc bằng window functions",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-window-functions-cte-analytics (SQL Phân tích với Window Functions, CTEs và Rollups) to my current task",
+    "Validate inputs and checklist for sql-window-functions-cte-analytics"
+  ]
+}
